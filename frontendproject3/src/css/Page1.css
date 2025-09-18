@@ -1,0 +1,13 @@
+/* Page1.css */
+
+
+
+.center-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    /* horizontal center */
+    align-items: center;
+    /* vertical center */
+    flex-direction: column;
+}
